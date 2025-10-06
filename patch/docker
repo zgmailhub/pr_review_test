@@ -1,0 +1,10 @@
+docker stop iseptese
+docker rm iseptese
+docker build -t podio_sync_updater .
+docker run -d -p 8080:80 -v /Users/ricardosousa/Projects/MESTRADO/podio_sync_updater:/home/ubuntu/podio_sync_updater --name iseptese podio_sync_updater
+docker exec -it iseptese bash
+
+
+
+composer dump-autoload
+composer update

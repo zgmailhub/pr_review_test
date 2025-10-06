@@ -1,0 +1,17 @@
+.title_message_error_update_configurations {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.error_message_update_configurations {
+    margin-left: auto;
+}
+
+.success_update_configurations {
+    color: #71af31;
+}
+
+.error_update_configurations {
+    color: #830d37;
+}

@@ -1,0 +1,32 @@
+/*
+ * Sidebar
+ */
+
+@media (min-width: 768px) {
+    .sidebar .offcanvas-lg {
+        position: -webkit-sticky;
+        position: sticky;
+        top: 48px;
+    }
+}
+
+.sidebar .nav-link {
+    font-size: .875rem;
+    font-weight: 500;
+}
+
+.sidebar .nav-link.active {
+    color: #1d7577;
+}
+
+.sidebar-heading {
+    font-size: .75rem;
+}
+
+.nav-link-href {
+    color: #31bfc1;
+}
+
+.nav-link-href:hover {
+    color: #1d7577;
+}
